@@ -1,0 +1,25 @@
+# Python & Ortamlar
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Model Ağırlıkları, Veri Setleri ve Çıktılar
+*.pth
+*.pt
+*.ckpt
+*.onnx
+data/
+dataset/
+outputs/
+soft_mask_*/
+*.csv
+
+# İşletim Sistemi ve IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.ipynb_checkpoints/
